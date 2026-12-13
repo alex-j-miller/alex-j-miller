@@ -3,18 +3,18 @@
     {
       "name": "MICIP",
       "url": "git@github.com:MiCHDevelopment/MICIP.git",
-      "commits": 4625,
-      "additions": 3685129,
-      "deletions": 2222359,
-      "net_loc": 1462770,
-      "current_loc": 671079
+      "commits": 4628,
+      "additions": 3687099,
+      "deletions": 2224136,
+      "net_loc": 1462963,
+      "current_loc": 671649
     }
   ],
   "totals": {
-    "commits": 4625,
-    "additions": 3685129,
-    "deletions": 2222359,
-    "net_loc": 1462770,
-    "current_loc": 671079
+    "commits": 4628,
+    "additions": 3687099,
+    "deletions": 2224136,
+    "net_loc": 1462963,
+    "current_loc": 671649
   }
 }

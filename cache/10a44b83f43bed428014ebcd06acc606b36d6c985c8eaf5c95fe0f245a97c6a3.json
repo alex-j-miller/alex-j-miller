@@ -12,7 +12,7 @@
     {
       "hash": "ff96045da66f73ae9abf60b9f1a50082ba2f818dc8f400ac6dfef30dc66c175f",
       "name": "alex-j-miller/alex-j-miller",
-      "commit_count": 59,
+      "commit_count": 60,
       "my_commits": 27,
       "additions": 1910,
       "deletions": 674
@@ -124,7 +124,7 @@
     {
       "hash": "86561b7b64ce8d21b7466fe0a033df4a9032830476d5462fb42e262bf4f493c1",
       "name": "alex-j-miller/alex-j-miller.github.io",
-      "commit_count": 1021,
+      "commit_count": 1022,
       "my_commits": 19,
       "additions": 55731,
       "deletions": 55612
@@ -284,7 +284,7 @@
     {
       "hash": "72d834e9fb6d9afab5db8fce8b63ebf239cfc7d2481ecd54eca5d1be28b9a799",
       "name": "Wynncraft-Veterans/vetsmod",
-      "commit_count": 887,
+      "commit_count": 896,
       "my_commits": 0,
       "additions": 0,
       "deletions": 0
@@ -420,10 +420,10 @@
     {
       "hash": "31035c485b5fa6293fc61f0f8a9e41c463bdd7cc10cd75f1fbfc3809e5d8a878",
       "name": "alex-j-miller/hashmark",
-      "commit_count": 49,
-      "my_commits": 49,
-      "additions": 22433,
-      "deletions": 2107
+      "commit_count": 125,
+      "my_commits": 125,
+      "additions": 101724,
+      "deletions": 3861
     },
     {
       "hash": "2c267db0d4263b032ab6f2a987c2b8be3acbe8cb88ae9e4e7393653ecb512996",
